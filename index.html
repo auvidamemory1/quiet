@@ -248,8 +248,10 @@
       content: "";
       position: absolute;
       inset: 0;
-      background-image: var(--pattern);
-      background-size: var(--pattern-size);
+      background:
+        var(--pattern),
+        url("1001349010.jpg") center / cover no-repeat;
+      opacity: 0.34;
       pointer-events: none;
     }
     .cover-card > * { position: relative; z-index: 1; }
@@ -309,8 +311,10 @@
       content: "";
       position: absolute;
       inset: 0;
-      background-image: var(--pattern);
-      background-size: var(--pattern-size);
+      background:
+        var(--pattern),
+        url("1001349010.jpg") center / cover repeat-y;
+      opacity: 0.32;
       pointer-events: none;
       z-index: 0;
     }
@@ -453,8 +457,9 @@
     .hero-circle::after, .couple-circle::after {
       content: "";
       position: absolute;
-      inset: -16px;
+      inset: -24px;
       background: url("1001349070.png") center / contain no-repeat;
+      filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.14));
       pointer-events: none;
       z-index: 3;
     }
@@ -1286,17 +1291,19 @@
       setText("story2", r[20]);
       setText("story3", r[21]);
 
-      const coverUrl = driveImgUrl(r[22]);
+      const galRaw = (r[25] || "").split(",").map((u) => driveImgUrl(u)).filter(Boolean);
+      const coverUrl = driveImgUrl(r[22]) || galRaw[0] || "";
+      const heroCoupleUrl = galRaw[0] || coverUrl;
       const brideUrl = driveImgUrl(r[23]);
       const groomUrl = driveImgUrl(r[24]);
       if (coverUrl) {
         document.getElementById("coverPhotoImg").src = coverUrl;
-        document.getElementById("heroPhotoImg").src = coverUrl;
+      }
+      if (heroCoupleUrl) {
+        document.getElementById("heroPhotoImg").src = heroCoupleUrl;
       }
       if (brideUrl) document.getElementById("bridePhotoImg").src = brideUrl;
       if (groomUrl) document.getElementById("groomPhotoImg").src = groomUrl;
-
-      const galRaw = (r[25] || "").split(",").map((u) => driveImgUrl(u)).filter(Boolean);
       const galGrid = document.getElementById("galleryGrid");
       galGrid.innerHTML = "";
       galRaw.forEach((src, i) => {
@@ -1430,9 +1437,10 @@
     // Efek geser teks & foto 5 detik (JANGAN DIUBAH)
     const dirs = ["from-left", "from-right", "from-top", "from-bottom"];
     const mediaAndText = document.querySelectorAll(
-      ".phone-frame img, .phone-frame h1, .phone-frame h2, .phone-frame h3, " +
+      ".phone-frame img, .phone-frame h1, .phone-frame h2, .phone-frame h3, .phone-frame p, " +
+      ".phone-frame .serif, .phone-frame .love-indicator, " +
       ".phone-frame .cd-box, .phone-frame .event-card, .phone-frame .story-card, " +
-      ".phone-frame .rsvp-card, .phone-frame .pill-btn, " +
+      ".phone-frame .rsvp-card, .phone-frame .pill-btn, .phone-frame .accent-band, " +
       ".cover-card .cover-photo, .cover-card h1, .cover-card .muted, .cover-card .pill-btn"
     );
     mediaAndText.forEach((el, idx) => {
@@ -1465,10 +1473,13 @@
     document.getElementById("openBtn").addEventListener("click", () => {
       setTimeout(() => {
         checkVisible();
-        document.querySelectorAll("#sec-hero .m-enter, #sec-hero .anim").forEach((el) => {
-          el.classList.remove("in");
-          void el.offsetWidth;
-          el.classList.add("in");
+        document.querySelectorAll(".phone-frame .m-enter, .phone-frame .anim").forEach((el) => {
+          const rect = el.getBoundingClientRect();
+          if (rect.top < (window.innerHeight || 800) * 1.1) {
+            el.classList.remove("in");
+            void el.offsetWidth;
+            el.classList.add("in");
+          }
         });
       }, 150);
     });
