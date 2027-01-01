@@ -81,7 +81,7 @@
       --pattern: radial-gradient(rgba(117, 91, 76, 0.22) 1px, transparent 1px);
       --pattern-size: 22px 22px; --radius-card: 16px;
       --frame-ring: inset 0 0 0 1px rgba(117, 91, 76, 0.22);
-      --floral-filter: hue-rotate(42deg) saturate(0.65) brightness(1.05);
+      --floral-filter: sepia(0.35) hue-rotate(-12deg) saturate(1.15) brightness(0.95);
     }
 
     :root[data-theme="birumuda"], body[data-theme="birumuda"] {
@@ -251,7 +251,8 @@
       background:
         var(--pattern),
         url("1001349010.jpg") center / cover no-repeat;
-      opacity: 0.34;
+      filter: var(--floral-filter) contrast(1.06);
+      opacity: 0.42;
       pointer-events: none;
     }
     .cover-card > * { position: relative; z-index: 1; }
@@ -314,7 +315,8 @@
       background:
         var(--pattern),
         url("1001349010.jpg") center / cover repeat-y;
-      opacity: 0.32;
+      filter: var(--floral-filter) contrast(1.06);
+      opacity: 0.38;
       pointer-events: none;
       z-index: 0;
     }
@@ -453,13 +455,15 @@
       display: block;
     }
 
-    /* Bingkai renda bulat (1001349070.png) pas di tepi foto bulat */
+    /* Bingkai renda bulat (1001349070.png) dibuat warna tua sesuai tema */
     .hero-circle::after, .couple-circle::after {
       content: "";
       position: absolute;
-      inset: -24px;
+      inset: -44px;
       background: url("1001349070.png") center / contain no-repeat;
-      filter: drop-shadow(0 4px 10px rgba(0, 0, 0, 0.14));
+      filter: brightness(0.28) contrast(1.45) var(--floral-filter) drop-shadow(0 4px 12px rgba(0, 0, 0, 0.25));
+      mix-blend-mode: multiply;
+      opacity: 0.96;
       pointer-events: none;
       z-index: 3;
     }
@@ -1292,8 +1296,8 @@
       setText("story3", r[21]);
 
       const galRaw = (r[25] || "").split(",").map((u) => driveImgUrl(u)).filter(Boolean);
-      const coverUrl = driveImgUrl(r[22]) || galRaw[0] || "";
-      const heroCoupleUrl = galRaw[0] || coverUrl;
+      const heroCoupleUrl = galRaw[0] || driveImgUrl(r[22]) || "";
+      const coverUrl = heroCoupleUrl;
       const brideUrl = driveImgUrl(r[23]);
       const groomUrl = driveImgUrl(r[24]);
       if (coverUrl) {
