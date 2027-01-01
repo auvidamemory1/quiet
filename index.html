@@ -250,10 +250,12 @@
       inset: 0;
       background:
         var(--pattern),
+        var(--soft-box),
         url("1001349038_3.jpg") center / cover no-repeat;
-      filter: var(--floral-filter) contrast(1.06);
-      opacity: 0.48;
+      filter: var(--floral-filter) contrast(1.08);
+      opacity: 0.72;
       pointer-events: none;
+      z-index: 0;
     }
     .cover-card > * { position: relative; z-index: 1; }
 
@@ -314,20 +316,29 @@
       inset: 0;
       background:
         var(--pattern),
+        var(--soft-box),
         url("1001349038_3.jpg") center / cover repeat-y;
-      filter: var(--floral-filter) contrast(1.06);
-      opacity: 0.42;
+      filter: var(--floral-filter) contrast(1.08);
+      opacity: 0.68;
       pointer-events: none;
       z-index: 0;
     }
 
     section, header, footer {
-      padding: 26px 20px;
+      padding: 28px 20px;
       position: relative;
       z-index: 2;
       width: 100%;
       max-width: 100%;
       min-width: 0;
+    }
+    .phone-frame > section:nth-of-type(odd),
+    .phone-frame > header {
+      background: rgba(255, 255, 255, 0.42);
+    }
+    .phone-frame > section:nth-of-type(even),
+    .phone-frame > footer {
+      background: var(--accent-soft);
     }
 
     /* Efek geser teks & foto 5 detik (JANGAN DIUBAH) */
@@ -368,9 +379,9 @@
 
     /* Hero bulat */
     .hero-circle {
-      width: 224px;
-      height: 224px;
-      margin: 22px auto 24px;
+      width: 196px;
+      height: 196px;
+      margin: 54px auto 62px;
       border-radius: 999px;
       position: relative;
       overflow: visible;
@@ -436,9 +447,9 @@
 
     /* Mempelai */
     .couple-circle {
-      width: 192px;
-      height: 192px;
-      margin: 12px auto 20px;
+      width: 174px;
+      height: 174px;
+      margin: 44px auto 54px;
       border-radius: 999px;
       position: relative;
       overflow: visible;
@@ -455,11 +466,11 @@
       display: block;
     }
 
-    /* Bingkai renda bulat (1001349172_2.png) warna tua sesuai tema */
+    /* Bingkai renda bulat (1001349172_2.png) pas di tepi foto & warna tua sesuai tema */
     .hero-circle::after, .couple-circle::after {
       content: "";
       position: absolute;
-      inset: -44px;
+      inset: -34px;
       background-color: var(--accent-dark);
       -webkit-mask: url("1001349172_2.png") center / contain no-repeat;
       mask: url("1001349172_2.png") center / contain no-repeat;
@@ -542,7 +553,11 @@
       text-transform: uppercase;
     }
 
-    /* Galeri 5 Foto */
+    /* Galeri 5 Foto: tepi warna tema + gerakan masuk */
+    #sec-gallery {
+      border-top: 3px solid var(--accent);
+      border-bottom: 3px solid var(--accent);
+    }
     .gal-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -555,8 +570,8 @@
       object-fit: cover;
       object-position: center 12%;
       border-radius: 14px;
-      border: 2px solid var(--paper);
-      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+      border: 3px solid var(--accent);
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.14);
       display: block;
       background: var(--soft-box);
     }
@@ -565,6 +580,7 @@
       height: 260px;
       object-fit: cover;
       object-position: center 12%;
+      border-color: var(--accent-dark);
     }
 
     /* Wedding Gift & RSVP */
@@ -1008,6 +1024,9 @@
       if (!key) return;
       document.documentElement.setAttribute("data-theme", key);
       document.body.setAttribute("data-theme", key);
+      document.body.style.background = "var(--outer-bg)";
+      const pf = document.querySelector(".phone-frame");
+      if (pf) pf.style.background = "var(--frame-bg)";
       try { localStorage.setItem("wedding_theme_last", key); } catch (_) {}
     }
 
@@ -1312,12 +1331,16 @@
       if (groomUrl) document.getElementById("groomPhotoImg").src = groomUrl;
       const galGrid = document.getElementById("galleryGrid");
       galGrid.innerHTML = "";
+      const galDirs = ["from-left", "from-right", "from-top", "from-bottom"];
       galRaw.forEach((src, i) => {
         const img = document.createElement("img");
         img.src = src;
         img.alt = `Gallery ${i + 1}`;
-        if (i === 4 && galRaw.length === 5) img.className = "gal-wide";
+        img.className = "m-enter " + galDirs[i % galDirs.length] + (i === 4 && galRaw.length === 5 ? " gal-wide" : "");
+        img.style.animationDelay = ((i % 4) * 0.25) + "s";
         galGrid.appendChild(img);
+        if (typeof obs !== "undefined" && obs) obs.observe(img);
+        img.classList.add("in");
       });
 
       const giftList = document.getElementById("giftList");
