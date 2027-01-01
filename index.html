@@ -21,7 +21,7 @@
       --line: rgba(68, 68, 68, 0.2);
       --accent: #777777;
       --accent-dark: #444444;
-      --accent-soft: rgba(119, 119, 119, 0.22);
+      --accent-soft: rgba(119, 119, 119, 0.14);
       --accent-ink: #ffffff;
       --gold: #cccccc;
       --leaf-main: #888888;
@@ -34,166 +34,177 @@
       --radius-card: 16px;
       --frame-ring: inset 0 0 0 1px rgba(136, 136, 136, 0.25);
       --floral-filter: none;
+      --floral-tint: rgba(240, 240, 240, 0.45);
     }
 
     :root[data-theme="hijau"], body[data-theme="hijau"] {
       --outer-bg: linear-gradient(155deg, #ecefdc 0%, #d8deb8 52%, #c3cd95 100%);
-      --frame-bg: linear-gradient(180deg, #fbfcf7 0%, #f1f5e6 52%, #e7edd6 100%);
-      --card-bg: linear-gradient(165deg, #ffffff 0%, #fbfcf7 60%, #f0f4e5 100%);
-      --soft-box: linear-gradient(145deg, #f4f7ea 0%, #e8eed7 100%);
+      --frame-bg: linear-gradient(180deg, #fbfcf7 0%, #f4f7ec 52%, #edf2e1 100%);
+      --card-bg: linear-gradient(165deg, #ffffff 0%, #fbfcf7 65%, #f4f7ec 100%);
+      --soft-box: linear-gradient(145deg, #f6f8ef 0%, #edf2e1 100%);
       --bg: #f4f7ec; --paper: #fdfffb; --card: #f8faf2;
       --ink: #222910; --muted: #525e33; --line: rgba(92, 110, 44, 0.2);
-      --accent: #5c6e2c; --accent-dark: #3f4c1c; --accent-soft: rgba(92, 110, 44, 0.22);
+      --accent: #5c6e2c; --accent-dark: #3f4c1c; --accent-soft: rgba(158, 171, 109, 0.16);
       --accent-ink: #fdfffb; --gold: #9eab6d; --leaf-main: #6b8247;
-      --leaf-soft: #a2b584; --petal-main: #f3f7e8; --petal-tint: #d7e2bc; --page-bg: #e7edd6;
-      --pattern: radial-gradient(rgba(107, 130, 71, 0.1) 1.2px, transparent 1.2px);
+      --leaf-soft: #a2b584; --petal-main: #f3f7e8; --petal-tint: #d7e2bc; --page-bg: #edf2e1;
+      --pattern: radial-gradient(rgba(107, 130, 71, 0.08) 1.2px, transparent 1.2px);
       --pattern-size: 24px 24px; --radius-card: 16px;
       --frame-ring: inset 0 0 0 1px rgba(158, 171, 109, 0.35);
-      --floral-filter: hue-rotate(115deg) saturate(0.75) brightness(1.02);
+      --floral-filter: hue-rotate(115deg) saturate(0.85) brightness(1.06);
+      --floral-tint: rgba(215, 226, 188, 0.42);
     }
 
     :root[data-theme="pink"], body[data-theme="pink"] {
       --outer-bg: linear-gradient(155deg, #f8e6ec 0%, #eed0da 52%, #e3b8c7 100%);
-      --frame-bg: linear-gradient(180deg, #fff9fb 0%, #faedf1 52%, #f5e1e8 100%);
-      --card-bg: linear-gradient(165deg, #ffffff 0%, #fff8fa 60%, #faecf0 100%);
-      --soft-box: linear-gradient(145deg, #fdf0f4 0%, #f7e2e9 100%);
+      --frame-bg: linear-gradient(180deg, #fff9fb 0%, #fdf2f6 52%, #faebf0 100%);
+      --card-bg: linear-gradient(165deg, #ffffff 0%, #fff9fb 65%, #fdf1f5 100%);
+      --soft-box: linear-gradient(145deg, #fef4f7 0%, #fae7ee 100%);
       --bg: #fdf2f6; --paper: #fffdfd; --card: #fcf4f7;
       --ink: #2f1b22; --muted: #6b4b56; --line: rgba(150, 75, 101, 0.2);
-      --accent: #964b65; --accent-dark: #703349; --accent-soft: rgba(150, 75, 101, 0.22);
+      --accent: #964b65; --accent-dark: #703349; --accent-soft: rgba(207, 150, 170, 0.16);
       --accent-ink: #fffdfd; --gold: #cf96aa; --leaf-main: #7e9286;
-      --leaf-soft: #b2c2b8; --petal-main: #fdebf1; --petal-tint: #ecc7d4; --page-bg: #f5e1e8;
-      --pattern: radial-gradient(circle at 20% 20%, rgba(207, 150, 170, 0.14) 0, transparent 42%);
+      --leaf-soft: #b2c2b8; --petal-main: #fdebf1; --petal-tint: #ecc7d4; --page-bg: #faebf0;
+      --pattern: radial-gradient(circle at 20% 20%, rgba(207, 150, 170, 0.12) 0, transparent 42%);
       --pattern-size: 100% 100%; --radius-card: 22px;
       --frame-ring: inset 0 0 0 1px rgba(207, 150, 170, 0.35);
-      --floral-filter: hue-rotate(0deg) saturate(1.0) brightness(1.02);
+      --floral-filter: hue-rotate(0deg) saturate(1.05) brightness(1.06);
+      --floral-tint: rgba(236, 199, 212, 0.38);
     }
 
     :root[data-theme="coklat"], body[data-theme="coklat"] {
       --outer-bg: linear-gradient(155deg, #eeeae7 0%, #e0d7d2 52%, #d2c4bc 100%);
-      --frame-bg: linear-gradient(180deg, #f9f8f8 0%, #f3f0ef 52%, #ede8e6 100%);
-      --card-bg: linear-gradient(165deg, #ffffff 0%, #f8f7f7 60%, #f1eeec 100%);
-      --soft-box: linear-gradient(145deg, #f3f0ef 0%, #ebe6e3 100%);
+      --frame-bg: linear-gradient(180deg, #fbf9f8 0%, #f5f2f0 52%, #efeae7 100%);
+      --card-bg: linear-gradient(165deg, #ffffff 0%, #faf8f7 65%, #f4f1ef 100%);
+      --soft-box: linear-gradient(145deg, #f6f4f2 0%, #ede8e5 100%);
       --bg: #f3f0ef; --paper: #fcfcfc; --card: #f7f6f5;
       --ink: #302721; --muted: #6f5d53; --line: rgba(121, 97, 83, 0.2);
-      --accent: #755b4c; --accent-dark: #544136; --accent-soft: rgba(117, 91, 76, 0.22);
+      --accent: #755b4c; --accent-dark: #544136; --accent-soft: rgba(173, 154, 143, 0.16);
       --accent-ink: #ffffff; --gold: #ad9a8f; --leaf-main: #89776c;
-      --leaf-soft: #b6aba5; --petal-main: #f2efed; --petal-tint: #e0d7d2; --page-bg: #ede8e6;
-      --pattern: radial-gradient(rgba(117, 91, 76, 0.22) 1px, transparent 1px);
+      --leaf-soft: #b6aba5; --petal-main: #f2efed; --petal-tint: #e0d7d2; --page-bg: #efeae7;
+      --pattern: radial-gradient(rgba(117, 91, 76, 0.1) 1px, transparent 1px);
       --pattern-size: 22px 22px; --radius-card: 16px;
       --frame-ring: inset 0 0 0 1px rgba(117, 91, 76, 0.22);
-      --floral-filter: sepia(0.38) hue-rotate(-10deg) saturate(1.1) brightness(0.96);
+      --floral-filter: sepia(0.42) hue-rotate(-10deg) saturate(1.08) brightness(1.03);
+      --floral-tint: rgba(224, 215, 210, 0.42);
     }
 
     :root[data-theme="birumuda"], body[data-theme="birumuda"] {
       --outer-bg: linear-gradient(155deg, #e5eff6 0%, #d1e2ee 52%, #bdd5e6 100%);
-      --frame-bg: linear-gradient(180deg, #f8fbfe 0%, #ecf4fa 52%, #dfecf6 100%);
-      --card-bg: linear-gradient(165deg, #ffffff 0%, #f9fcff 60%, #edf5fb 100%);
-      --soft-box: linear-gradient(145deg, #edf5fb 0%, #dfecf6 100%);
+      --frame-bg: linear-gradient(180deg, #fafcfe 0%, #f1f7fb 52%, #e8f1f8 100%);
+      --card-bg: linear-gradient(165deg, #ffffff 0%, #fafcfe 65%, #f0f6fa 100%);
+      --soft-box: linear-gradient(145deg, #f3f8fb 0%, #e7f0f7 100%);
       --bg: #eef5fa; --paper: #fcfefe; --card: #f4f9fc;
       --ink: #1d2933; --muted: #496073; --line: rgba(72, 111, 140, 0.2);
-      --accent: #486f8c; --accent-dark: #325066; --accent-soft: rgba(72, 111, 140, 0.22);
+      --accent: #486f8c; --accent-dark: #325066; --accent-soft: rgba(150, 183, 207, 0.16);
       --accent-ink: #fcfefe; --gold: #96b7cf; --leaf-main: #6a8d7e;
-      --leaf-soft: #9eb9ad; --petal-main: #edf5fb; --petal-tint: #cce0ef; --page-bg: #dfecf6;
-      --pattern: radial-gradient(circle at 50% 0%, rgba(150, 183, 207, 0.2) 0, transparent 58%);
+      --leaf-soft: #9eb9ad; --petal-main: #edf5fb; --petal-tint: #cce0ef; --page-bg: #e8f1f8;
+      --pattern: radial-gradient(circle at 50% 0%, rgba(150, 183, 207, 0.12) 0, transparent 58%);
       --pattern-size: 100% 100%; --radius-card: 16px;
       --frame-ring: inset 0 0 0 1px rgba(150, 183, 207, 0.34);
-      --floral-filter: hue-rotate(185deg) saturate(0.75) brightness(1.06);
+      --floral-filter: hue-rotate(185deg) saturate(0.85) brightness(1.09);
+      --floral-tint: rgba(204, 224, 239, 0.42);
     }
 
     :root[data-theme="birutua"], body[data-theme="birutua"] {
       --outer-bg: linear-gradient(155deg, #e5e8f1 0%, #ccd3e6 52%, #b1bedc 100%);
-      --frame-bg: linear-gradient(180deg, #f7f8fa 0%, #edeff5 52%, #e2e7f0 100%);
-      --card-bg: linear-gradient(165deg, #ffffff 0%, #f6f7f9 60%, #eaedf3 100%);
-      --soft-box: linear-gradient(145deg, #edeff5 0%, #dfe4ef 100%);
+      --frame-bg: linear-gradient(180deg, #f9fafe 0%, #f0f2f8 52%, #e7ebf4 100%);
+      --card-bg: linear-gradient(165deg, #ffffff 0%, #f8f9fc 65%, #eef1f7 100%);
+      --soft-box: linear-gradient(145deg, #f2f4f9 0%, #e6eaf3 100%);
       --bg: #edeff5; --paper: #fbfcfc; --card: #f4f5f8;
       --ink: #1a2338; --muted: #46567c; --line: rgba(65, 87, 139, 0.2);
-      --accent: #395189; --accent-dark: #273962; --accent-soft: rgba(57, 81, 137, 0.22);
+      --accent: #395189; --accent-dark: #273962; --accent-soft: rgba(129, 147, 187, 0.16);
       --accent-ink: #ffffff; --gold: #8193bb; --leaf-main: #5e6f97;
-      --leaf-soft: #9ca7bf; --petal-main: #ebeef4; --petal-tint: #ccd3e6; --page-bg: #e2e7f0;
-      --pattern: radial-gradient(rgba(57, 81, 137, 0.22) 1px, transparent 1px);
+      --leaf-soft: #9ca7bf; --petal-main: #ebeef4; --petal-tint: #ccd3e6; --page-bg: #e7ebf4;
+      --pattern: radial-gradient(rgba(57, 81, 137, 0.1) 1px, transparent 1px);
       --pattern-size: 22px 22px; --radius-card: 16px;
       --frame-ring: inset 0 0 0 1px rgba(57, 81, 137, 0.22);
-      --floral-filter: hue-rotate(215deg) saturate(0.85) brightness(0.96);
+      --floral-filter: hue-rotate(215deg) saturate(0.92) brightness(1.05);
+      --floral-tint: rgba(204, 211, 230, 0.44);
     }
 
     :root[data-theme="kuning"], body[data-theme="kuning"] {
       --outer-bg: linear-gradient(155deg, #f0eee5 0%, #e5dfcc 52%, #dbd2b3 100%);
-      --frame-bg: linear-gradient(180deg, #faf9f7 0%, #f5f3ed 52%, #f0ede3 100%);
-      --card-bg: linear-gradient(165deg, #ffffff 0%, #f9f8f6 60%, #f3f1ea 100%);
-      --soft-box: linear-gradient(145deg, #f5f3ed 0%, #eeebdf 100%);
+      --frame-bg: linear-gradient(180deg, #fcfbfa 0%, #f7f5ef 52%, #f2efe5 100%);
+      --card-bg: linear-gradient(165deg, #ffffff 0%, #faf9f6 65%, #f6f4ed 100%);
+      --soft-box: linear-gradient(145deg, #f7f5ef 0%, #f0ede3 100%);
       --bg: #f5f3ed; --paper: #fcfcfb; --card: #f8f7f4;
       --ink: #37301b; --muted: #7a6e48; --line: rgba(137, 121, 67, 0.2);
-      --accent: #86753c; --accent-dark: #615429; --accent-soft: rgba(134, 117, 60, 0.22);
+      --accent: #86753c; --accent-dark: #615429; --accent-soft: rgba(185, 173, 131, 0.16);
       --accent-ink: #ffffff; --gold: #b9ad83; --leaf-main: #958960;
-      --leaf-soft: #beb69d; --petal-main: #f4f2eb; --petal-tint: #e5dfcc; --page-bg: #f0ede3;
-      --pattern: radial-gradient(rgba(134, 117, 60, 0.22) 1px, transparent 1px);
+      --leaf-soft: #beb69d; --petal-main: #f4f2eb; --petal-tint: #e5dfcc; --page-bg: #f2efe5;
+      --pattern: radial-gradient(rgba(134, 117, 60, 0.1) 1px, transparent 1px);
       --pattern-size: 22px 22px; --radius-card: 16px;
       --frame-ring: inset 0 0 0 1px rgba(134, 117, 60, 0.22);
-      --floral-filter: hue-rotate(52deg) saturate(0.85) brightness(1.05);
+      --floral-filter: hue-rotate(52deg) saturate(0.92) brightness(1.08);
+      --floral-tint: rgba(229, 223, 204, 0.44);
     }
 
     :root[data-theme="ungu"], body[data-theme="ungu"] {
       --outer-bg: linear-gradient(155deg, #eee7ed 0%, #e1d0de 52%, #d5b9cf 100%);
-      --frame-bg: linear-gradient(180deg, #faf8f9 0%, #f3eff2 52%, #eee5ec 100%);
-      --card-bg: linear-gradient(165deg, #ffffff 0%, #f8f6f8 60%, #f1ecf0 100%);
-      --soft-box: linear-gradient(145deg, #f4eef3 0%, #ece2ea 100%);
+      --frame-bg: linear-gradient(180deg, #fcfafc 0%, #f6f2f6 52%, #f1eaf0 100%);
+      --card-bg: linear-gradient(165deg, #ffffff 0%, #faf8fa 65%, #f5f0f4 100%);
+      --soft-box: linear-gradient(145deg, #f6f2f6 0%, #eee6ed 100%);
       --bg: #f3eff2; --paper: #fcfcfc; --card: #f7f5f7;
       --ink: #321f2e; --muted: #72506b; --line: rgba(126, 78, 116, 0.2);
-      --accent: #7a4870; --accent-dark: #583250; --accent-soft: rgba(122, 72, 112, 0.22);
+      --accent: #7a4870; --accent-dark: #583250; --accent-soft: rgba(176, 140, 169, 0.16);
       --accent-ink: #ffffff; --gold: #b08ca9; --leaf-main: #8c6885;
-      --leaf-soft: #b8a2b4; --petal-main: #f3edf1; --petal-tint: #e1d0de; --page-bg: #eee5ec;
-      --pattern: radial-gradient(rgba(122, 72, 112, 0.22) 1px, transparent 1px);
+      --leaf-soft: #b8a2b4; --petal-main: #f3edf1; --petal-tint: #e1d0de; --page-bg: #f1eaf0;
+      --pattern: radial-gradient(rgba(122, 72, 112, 0.1) 1px, transparent 1px);
       --pattern-size: 22px 22px; --radius-card: 16px;
       --frame-ring: inset 0 0 0 1px rgba(122, 72, 112, 0.22);
-      --floral-filter: hue-rotate(295deg) saturate(0.78) brightness(1.02);
+      --floral-filter: hue-rotate(295deg) saturate(0.88) brightness(1.06);
+      --floral-tint: rgba(225, 208, 222, 0.44);
     }
 
     :root[data-theme="abu"], body[data-theme="abu"] {
       --outer-bg: linear-gradient(155deg, #eaebec 0%, #d7d9db 52%, #c4c8ca 100%);
-      --frame-bg: linear-gradient(180deg, #f8f9f9 0%, #f0f1f2 52%, #e8eaea 100%);
-      --card-bg: linear-gradient(165deg, #ffffff 0%, #f7f7f8 60%, #eeefef 100%);
-      --soft-box: linear-gradient(145deg, #f0f1f2 0%, #e6e7e8 100%);
+      --frame-bg: linear-gradient(180deg, #fafbfb 0%, #f3f4f5 52%, #eceeed 100%);
+      --card-bg: linear-gradient(165deg, #ffffff 0%, #f9fafa 65%, #f2f3f3 100%);
+      --soft-box: linear-gradient(145deg, #f3f4f5 0%, #e9eaea 100%);
       --bg: #f0f1f2; --paper: #fcfcfc; --card: #f6f6f6;
       --ink: #272a2b; --muted: #5d6265; --line: rgba(96, 104, 108, 0.2);
-      --accent: #5b6367; --accent-dark: #404649; --accent-soft: rgba(91, 99, 103, 0.22);
+      --accent: #5b6367; --accent-dark: #404649; --accent-soft: rgba(154, 160, 162, 0.16);
       --accent-ink: #ffffff; --gold: #9aa0a2; --leaf-main: #767c7f;
-      --leaf-soft: #abaeb0; --petal-main: #eff0f0; --petal-tint: #d7d9db; --page-bg: #e8eaea;
-      --pattern: radial-gradient(rgba(91, 99, 103, 0.22) 1px, transparent 1px);
+      --leaf-soft: #abaeb0; --petal-main: #eff0f0; --petal-tint: #d7d9db; --page-bg: #eceeed;
+      --pattern: radial-gradient(rgba(91, 99, 103, 0.1) 1px, transparent 1px);
       --pattern-size: 22px 22px; --radius-card: 16px;
       --frame-ring: inset 0 0 0 1px rgba(91, 99, 103, 0.22);
-      --floral-filter: saturate(0.12) brightness(1.03);
+      --floral-filter: saturate(0.14) brightness(1.08);
+      --floral-tint: rgba(215, 217, 219, 0.44);
     }
 
     :root[data-theme="merah"], body[data-theme="merah"] {
       --outer-bg: linear-gradient(155deg, #f1e5e7 0%, #e6ccd1 52%, #dcb1ba 100%);
-      --frame-bg: linear-gradient(180deg, #faf7f8 0%, #f5edef 52%, #f0e2e5 100%);
-      --card-bg: linear-gradient(165deg, #ffffff 0%, #f9f6f6 60%, #f3eaec 100%);
-      --soft-box: linear-gradient(145deg, #f5edef 0%, #efdfe2 100%);
+      --frame-bg: linear-gradient(180deg, #fcf9fa 0%, #f7f1f2 52%, #f2e8ea 100%);
+      --card-bg: linear-gradient(165deg, #ffffff 0%, #faf8f8 65%, #f6eff0 100%);
+      --soft-box: linear-gradient(145deg, #f7f1f2 0%, #f0e5e7 100%);
       --bg: #f5edef; --paper: #fcfbfc; --card: #f8f4f5;
       --ink: #381a20; --muted: #7c4651; --line: rgba(139, 65, 80, 0.2);
-      --accent: #893949; --accent-dark: #622733; --accent-soft: rgba(137, 57, 73, 0.22);
+      --accent: #893949; --accent-dark: #622733; --accent-soft: rgba(187, 129, 141, 0.16);
       --accent-ink: #ffffff; --gold: #bb818d; --leaf-main: #975e69;
-      --leaf-soft: #bf9ca3; --petal-main: #f4ebed; --petal-tint: #e6ccd1; --page-bg: #f0e2e5;
-      --pattern: radial-gradient(rgba(137, 57, 73, 0.22) 1px, transparent 1px);
+      --leaf-soft: #bf9ca3; --petal-main: #f4ebed; --petal-tint: #e6ccd1; --page-bg: #f2e8ea;
+      --pattern: radial-gradient(rgba(137, 57, 73, 0.1) 1px, transparent 1px);
       --pattern-size: 22px 22px; --radius-card: 16px;
       --frame-ring: inset 0 0 0 1px rgba(137, 57, 73, 0.22);
-      --floral-filter: hue-rotate(-8deg) saturate(1.25) brightness(0.96);
+      --floral-filter: hue-rotate(-8deg) saturate(1.25) brightness(1.04);
+      --floral-tint: rgba(230, 204, 209, 0.42);
     }
 
     :root[data-theme="cream"], body[data-theme="cream"] {
       --outer-bg: linear-gradient(155deg, #fbf7f0 0%, #f4ece0 52%, #eadcc8 100%);
-      --frame-bg: linear-gradient(180deg, #fffefb 0%, #fbf7f1 52%, #f6efe4 100%);
-      --card-bg: linear-gradient(165deg, #ffffff 0%, #fffdf9 60%, #faf4ea 100%);
-      --soft-box: linear-gradient(145deg, #fcf8f2 0%, #f3eae0 100%);
+      --frame-bg: linear-gradient(180deg, #fffefb 0%, #fcf9f4 52%, #f8f3eb 100%);
+      --card-bg: linear-gradient(165deg, #ffffff 0%, #fffdfa 65%, #fbf7f0 100%);
+      --soft-box: linear-gradient(145deg, #fcf9f4 0%, #f6f0e6 100%);
       --bg: #faf6ef; --paper: #ffffff; --card: #fdfaf5;
       --ink: #4a3826; --muted: #826a52; --line: rgba(168, 126, 76, 0.22);
-      --accent: #b6874e; --accent-dark: #936835; --accent-soft: rgba(182, 135, 78, 0.22);
+      --accent: #b6874e; --accent-dark: #936835; --accent-soft: rgba(217, 188, 146, 0.16);
       --accent-ink: #ffffff; --gold: #d9bc92; --leaf-main: #b7a488;
-      --leaf-soft: #d7cab6; --petal-main: #fffaf2; --petal-tint: #f2e5d2; --page-bg: #f6efe4;
-      --pattern: radial-gradient(rgba(182, 135, 78, 0.14) 1px, transparent 1px);
+      --leaf-soft: #d7cab6; --petal-main: #fffaf2; --petal-tint: #f2e5d2; --page-bg: #f8f3eb;
+      --pattern: radial-gradient(rgba(182, 135, 78, 0.08) 1px, transparent 1px);
       --pattern-size: 20px 20px; --radius-card: 18px;
       --frame-ring: inset 0 0 0 1px rgba(217, 188, 146, 0.45);
-      --floral-filter: sepia(0.22) saturate(0.7) brightness(1.08);
+      --floral-filter: sepia(0.24) saturate(0.75) brightness(1.1);
+      --floral-tint: rgba(242, 229, 210, 0.42);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -212,16 +223,17 @@
     .script { font-family: "Alex Brush", cursive; font-weight: 400; }
     .muted { color: var(--muted); font-size: 13px; line-height: 1.65; }
 
-    /* COVER */
+    /* COVER FULL-BLEED */
     .cover {
       position: fixed;
       inset: 0;
       z-index: 90;
       display: flex;
       justify-content: center;
-      align-items: center;
+      align-items: stretch;
       width: 100%;
-      padding: 12px;
+      height: 100dvh;
+      padding: 0;
       background: var(--outer-bg);
       transition: opacity 0.65s ease, visibility 0.65s ease;
     }
@@ -229,12 +241,11 @@
 
     .cover-card {
       width: 100%;
-      max-width: 430px;
+      max-width: 440px;
       height: 100%;
-      max-height: 840px;
       background: var(--frame-bg);
       box-shadow: var(--frame-ring), 0 22px 48px rgba(0, 0, 0, 0.14);
-      border-radius: 26px;
+      border-radius: 0;
       padding: 62px 30px 46px;
       display: flex;
       flex-direction: column;
@@ -249,10 +260,11 @@
       position: absolute;
       inset: 0;
       background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.42), var(--floral-tint)),
         var(--pattern),
         url("1001349244.jpg") center / cover no-repeat;
-      filter: var(--floral-filter) contrast(1.04);
-      opacity: 0.9;
+      filter: var(--floral-filter) contrast(1.02);
+      opacity: 0.96;
       pointer-events: none;
       z-index: 0;
     }
@@ -260,8 +272,8 @@
 
     .cover-photo {
       background: var(--soft-box);
-      width: 196px;
-      height: 244px;
+      width: 204px;
+      height: 254px;
       border-radius: 999px 999px 24px 24px;
       overflow: hidden;
       border: 3px solid var(--paper);
@@ -314,10 +326,11 @@
       position: absolute;
       inset: 0;
       background:
+        linear-gradient(180deg, rgba(255, 255, 255, 0.48), var(--floral-tint)),
         var(--pattern),
         url("1001349244.jpg") center top / 100% auto repeat-y;
-      filter: var(--floral-filter) contrast(1.03);
-      opacity: 0.88;
+      filter: var(--floral-filter) contrast(1.01);
+      opacity: 0.96;
       pointer-events: none;
       z-index: 0;
     }
@@ -335,7 +348,7 @@
       width: 28px;
       height: 28px;
       color: var(--accent);
-      filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.12));
+      filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
       animation: bfFloat 9s ease-in-out infinite;
     }
     .orn-butterfly svg {
@@ -366,21 +379,21 @@
       width: 14px;
       height: 18px;
       color: var(--gold);
-      opacity: 0.78;
+      opacity: 0.72;
       animation: petalFall 10s linear infinite;
     }
     .orn-petal svg { width: 100%; height: 100%; display: block; fill: currentColor; }
-    .orn-petal.p1 { left: 10%; animation-duration: 9.5s; animation-delay: 0s; color: var(--accent); opacity: 0.6; }
+    .orn-petal.p1 { left: 10%; animation-duration: 9.5s; animation-delay: 0s; color: var(--accent); opacity: 0.55; }
     .orn-petal.p2 { left: 32%; animation-duration: 12s; animation-delay: -2.5s; width: 12px; height: 16px; color: var(--gold); }
-    .orn-petal.p3 { left: 58%; animation-duration: 10.5s; animation-delay: -5s; color: var(--accent-dark); opacity: 0.5; }
+    .orn-petal.p3 { left: 58%; animation-duration: 10.5s; animation-delay: -5s; color: var(--accent-dark); opacity: 0.45; }
     .orn-petal.p4 { left: 78%; animation-duration: 13s; animation-delay: -7s; width: 16px; height: 20px; color: var(--gold); }
-    .orn-petal.p5 { left: 90%; animation-duration: 11s; animation-delay: -1.5s; color: var(--accent); opacity: 0.55; }
+    .orn-petal.p5 { left: 90%; animation-duration: 11s; animation-delay: -1.5s; color: var(--accent); opacity: 0.5; }
 
     @keyframes petalFall {
       0%   { transform: translateY(-30px) translateX(0) rotate(0deg); opacity: 0; }
-      10%  { opacity: 0.8; }
-      50%  { transform: translateY(50vh) translateX(26px) rotate(180deg); opacity: 0.75; }
-      90%  { opacity: 0.7; }
+      10%  { opacity: 0.75; }
+      50%  { transform: translateY(50vh) translateX(26px) rotate(180deg); opacity: 0.7; }
+      90%  { opacity: 0.65; }
       100% { transform: translateY(110vh) translateX(-18px) rotate(360deg); opacity: 0; }
     }
 
@@ -422,22 +435,14 @@
       background: var(--accent) !important;
       color: var(--accent-ink) !important;
     }
-    .phone-frame > section:nth-of-type(odd)::before,
-    .phone-frame > header::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: rgba(255, 255, 255, 0.28);
-      pointer-events: none;
-      z-index: -1;
-    }
-    .phone-frame > section:nth-of-type(even)::before,
+    /* Warna latar seragam terang di semua section */
+    .phone-frame > section:not(.accent-band)::before,
+    .phone-frame > header::before,
     .phone-frame > footer::before {
       content: "";
       position: absolute;
       inset: 0;
-      background: var(--accent-soft);
-      opacity: 0.42;
+      background: rgba(255, 255, 255, 0.48);
       pointer-events: none;
       z-index: -1;
     }
@@ -654,7 +659,7 @@
       text-transform: uppercase;
     }
 
-    /* Galeri 5 Foto: tepi warna tema + gerakan masuk */
+    /* Galeri 5 Foto: efek zoom-in slowmo dari jauh */
     #sec-gallery {
       border-top: 3px solid var(--accent);
       border-bottom: 3px solid var(--accent);
@@ -665,9 +670,15 @@
       gap: 10px;
       margin-top: 14px;
     }
-    @keyframes galSlowIn {
-      0% { opacity: 0; transform: translate3d(0, 26px, 0) scale(0.96); }
-      100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+    @keyframes galSlowZoomIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.68) translate3d(0, 12px, 0);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1) translate3d(0, 0, 0);
+      }
     }
     .gal-item {
       position: relative;
@@ -690,24 +701,26 @@
       object-position: center 12%;
       display: block;
       opacity: 0;
+      transform: scale(0.68);
       border: none;
       border-radius: 0;
       box-shadow: none;
       background: transparent;
+      will-change: transform, opacity;
     }
     .gal-item.in img {
-      animation: galSlowIn 3.2s cubic-bezier(0.16, 1, 0.3, 1) both;
+      animation: galSlowZoomIn 6s cubic-bezier(0.16, 1, 0.3, 1) both;
     }
     .gal-overlay {
       position: absolute;
       inset: 0;
-      background: linear-gradient(180deg, rgba(0,0,0,0) 45%, var(--accent-dark) 135%);
-      opacity: 0.75;
+      background: linear-gradient(180deg, rgba(255,255,255,0.08) 45%, var(--accent-soft) 135%);
+      opacity: 0.45;
       pointer-events: none;
-      transition: opacity 1.4s ease;
+      transition: opacity 2.2s ease;
     }
     .gal-item.in .gal-overlay {
-      opacity: 0.22;
+      opacity: 0.12;
     }
 
     /* Wedding Gift & RSVP */
@@ -846,7 +859,7 @@
       padding: 8px 2px;
     }
 
-    /* LOADING SCREEN: warna bg sesuai tema + 5 burung kecil melingkar berputar tanpa teks */
+    /* LOADING SCREEN */
     .loading-screen {
       position: fixed;
       inset: 0;
@@ -906,7 +919,6 @@
   <!-- COVER DEPAN -->
   <div class="cover" id="cover">
     <div class="cover-card">
-      <!-- Ikon bergerak otomatis sesuai tema pada cover -->
       <div class="floating-ornaments" aria-hidden="true">
         <div class="orn-butterfly bf1">
           <svg viewBox="0 0 64 64" fill="currentColor"><path d="M32 29c-2-10-12-18-21-15-8 3-7 16 4 21-8 5-7 16 2 17 7 1 13-6 15-14 2 8 8 15 15 14 9-1 10-12 2-17 11-5 12-18 4-21-9-3-19 5-21 15z" opacity="0.88"/><circle cx="32" cy="30" r="2.2"/></svg>
@@ -943,7 +955,6 @@
 
   <!-- ISI UNDANGAN -->
   <div class="phone-frame">
-    <!-- Ikon bergerak otomatis sesuai tema pada isi undangan -->
     <div class="floating-ornaments" aria-hidden="true">
       <div class="orn-butterfly bf1">
         <svg viewBox="0 0 64 64" fill="currentColor"><path d="M32 29c-2-10-12-18-21-15-8 3-7 16 4 21-8 5-7 16 2 17 7 1 13-6 15-14 2 8 8 15 15 14 9-1 10-12 2-17 11-5 12-18 4-21-9-3-19 5-21 15z" opacity="0.88"/><circle cx="32" cy="30" r="2.2"/></svg>
@@ -1048,7 +1059,6 @@
         <a class="pill-btn" id="resepsiMapBtn" href="#" target="_blank" rel="noopener" style="margin-top:12px; padding:8px 18px; font-size:12px;">Google Maps</a>
       </div>
 
-      <!-- Tombol Google Maps tunggal jika hanya ada 1 alamat -->
       <div id="singleMapWrap" style="text-align:center; display:none; margin-top:4px;">
         <a class="pill-btn pill-outline" id="singleMapBtn" href="#" target="_blank" rel="noopener" style="padding:10px 24px; font-size:13px;">Google Maps</a>
       </div>
@@ -1140,7 +1150,6 @@
     const SHEET_ID = "10exxzCzIQlZ81Y38CiGQVcuccBMutjf-hfyNSjnqCLo";
     const SHEET_CSV_URL = `https://docs.google.com/spreadsheets/d/${SHEET_ID}/gviz/tq?tqx=out:csv&sheet=Jawaban+Formulir+1`;
 
-    // Daftar 15 musik latar belakang
     const MUSIC_LIST = [
       { key: "menikahimu", file: "menikahimu.mp3" },
       { key: "menua bersama", file: "menua-bersama.mp3" },
@@ -1173,7 +1182,6 @@
       }
     }
 
-    // Daftar kunci tema sesuai :root[data-theme="..."]
     const VALID_THEMES = [
       "birumuda", "birutua", "hijau", "pink", "coklat",
       "kuning", "ungu", "abu", "merah", "cream"
@@ -1199,7 +1207,6 @@
       try { localStorage.setItem("wedding_theme_last", key); } catch (_) {}
     }
 
-    // Helper: slugify nama cover pasangan
     function slugify(str) {
       return (str || "")
         .toLowerCase()
@@ -1208,7 +1215,6 @@
         .replace(/^-+|-+$/g, "");
     }
 
-    // Helper: konversi URL Google Drive menjadi URL gambar langsung
     function driveImgUrl(url) {
       if (!url) return "";
       const s = url.trim();
@@ -1220,7 +1226,6 @@
       return id ? `https://drive.google.com/thumbnail?id=${id}&sz=w1000` : s;
     }
 
-    // Helper: parse CSV dengan aman
     function parseCSV(text) {
       const rows = [];
       let row = [];
@@ -1337,7 +1342,6 @@
       if (el) el.textContent = val || "-";
     }
 
-    // Countdown
     let countdownTarget = new Date("2027-02-14T08:00:00+07:00").getTime();
     const pad = (n) => String(Math.max(0, n)).padStart(2, "0");
     function tick() {
@@ -1350,7 +1354,6 @@
     tick();
     setInterval(tick, 1000);
 
-    // State ucapan RSVP
     let currentWeddingKey = "default";
     let wishes = [];
     let showAllWishes = false;
@@ -1403,7 +1406,6 @@
       renderWishes();
     });
 
-    // Render data pasangan ke HTML
     function applyWeddingData(r) {
       applyColorTheme(r[5]);
       applyMusicTrack(r[6]);
@@ -1433,7 +1435,6 @@
       setText("groomName", r[10]);
       setText("groomParents", r[11]);
 
-      // Akad & Resepsi + logika 1 alamat vs 2 alamat
       const akad = parseEventDetail(r[13], tglPernikahan);
       setText("akadDay", akad.dayName || "-");
       setText("akadDateNum", akad.dateNum || "-");
@@ -1493,25 +1494,21 @@
       const coverUrl = heroCoupleUrl;
       const brideUrl = driveImgUrl(r[23]);
       const groomUrl = driveImgUrl(r[24]);
-      if (coverUrl) {
-        document.getElementById("coverPhotoImg").src = coverUrl;
-      }
-      if (heroCoupleUrl) {
-        document.getElementById("heroPhotoImg").src = heroCoupleUrl;
-      }
+      if (coverUrl) document.getElementById("coverPhotoImg").src = coverUrl;
+      if (heroCoupleUrl) document.getElementById("heroPhotoImg").src = heroCoupleUrl;
       if (brideUrl) document.getElementById("bridePhotoImg").src = brideUrl;
       if (groomUrl) document.getElementById("groomPhotoImg").src = groomUrl;
+
       const galGrid = document.getElementById("galleryGrid");
       galGrid.innerHTML = "";
-      const galDirs = ["from-left", "from-right", "from-top", "from-bottom"];
       galRaw.forEach((src, i) => {
         const item = document.createElement("div");
-        item.className = "gal-item m-enter " + galDirs[i % galDirs.length] + (i === 4 && galRaw.length === 5 ? " gal-wide" : "");
-        item.style.animationDelay = ((i % 4) * 0.25) + "s";
+        item.className = "gal-item" + (i === 4 && galRaw.length === 5 ? " gal-wide" : "");
 
         const img = document.createElement("img");
         img.src = src;
         img.alt = `Gallery ${i + 1}`;
+        img.style.animationDelay = ((i % 5) * 0.35) + "s";
 
         const overlay = document.createElement("div");
         overlay.className = "gal-overlay";
@@ -1519,8 +1516,7 @@
         item.appendChild(img);
         item.appendChild(overlay);
         galGrid.appendChild(item);
-        if (typeof obs !== "undefined" && obs) obs.observe(item);
-        item.classList.add("in");
+        if (typeof galObs !== "undefined" && galObs) galObs.observe(item);
       });
 
       const giftList = document.getElementById("giftList");
@@ -1620,7 +1616,6 @@
       .finally(() => { checkVisible(); setTimeout(hideLoader, 350); });
     setTimeout(hideLoader, 5000);
 
-    // Musik & Cover
     const audio = document.getElementById("bgMusic");
     const musicBtn = document.getElementById("musicBtn");
     let playing = false;
@@ -1646,7 +1641,7 @@
     // Efek geser teks & foto 5 detik (JANGAN DIUBAH)
     const dirs = ["from-left", "from-right", "from-top", "from-bottom"];
     const mediaAndText = document.querySelectorAll(
-      ".phone-frame img, .phone-frame h1, .phone-frame h2, .phone-frame h3, .phone-frame p, " +
+      ".phone-frame img:not(.gal-item img), .phone-frame h1, .phone-frame h2, .phone-frame h3, .phone-frame p, " +
       ".phone-frame .serif, .phone-frame .love-indicator, " +
       ".phone-frame .cd-box, .phone-frame .event-card, .phone-frame .story-card, " +
       ".phone-frame .rsvp-card, .phone-frame .pill-btn, .phone-frame .accent-band, " +
@@ -1659,11 +1654,27 @@
 
     const animEls = document.querySelectorAll(".anim, .m-enter");
     const triggerAnim = (el) => { if (!el.classList.contains("in")) el.classList.add("in"); };
+
+    const galObs = ("IntersectionObserver" in window)
+      ? new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("in");
+              galObs.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: "0px 0px 30px 0px" })
+      : null;
+
     const checkVisible = () => {
       const vh = window.innerHeight || 800;
       animEls.forEach((el) => {
         const rect = el.getBoundingClientRect();
         if (rect.top < vh * 0.98 && rect.bottom > -60) triggerAnim(el);
+      });
+      document.querySelectorAll(".gal-item").forEach((item) => {
+        const rect = item.getBoundingClientRect();
+        if (rect.top < vh * 0.98 && rect.bottom > -40) item.classList.add("in");
       });
     };
 
@@ -1697,12 +1708,10 @@
     window.addEventListener("load", () => { checkVisible(); setTimeout(checkVisible, 300); });
     checkVisible();
 
-    // Wedding Gift toggle
     document.getElementById("toggleGiftBtn").addEventListener("click", () => {
       document.getElementById("giftBox").classList.toggle("show");
     });
 
-    // RSVP toggle & submit
     const radioBtns = document.querySelectorAll(".radio-btn");
     radioBtns.forEach((btn) => {
       btn.addEventListener("click", () => {
