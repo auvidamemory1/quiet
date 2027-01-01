@@ -224,7 +224,6 @@
     .script { font-family: "Alex Brush", cursive; font-weight: 400; }
     .muted { color: var(--muted); font-size: 13px; line-height: 1.65; }
 
-    /* COVER FULL-BLEED */
     .cover {
       position: fixed;
       inset: 0;
@@ -311,7 +310,6 @@
       border-color: var(--accent);
     }
 
-    /* ISI */
     .phone-frame {
       width: 100%;
       max-width: 440px;
@@ -326,8 +324,7 @@
       content: "";
       position: absolute;
       inset: 0;
-      background:
-        var(--bg-tile-url) center top / 100% auto repeat-y;
+      background: var(--bg-tile-url) center top / 100% auto repeat-y;
       filter: var(--floral-filter) contrast(1.01);
       opacity: 0.96;
       pointer-events: none;
@@ -671,14 +668,8 @@
       align-items: start;
     }
     @keyframes galSlowZoomIn {
-      0% {
-        opacity: 0;
-        transform: scale(0.68) translate3d(0, 12px, 0);
-      }
-      100% {
-        opacity: 1;
-        transform: scale(1) translate3d(0, 0, 0);
-      }
+      0% { opacity: 0; transform: scale(0.68) translate3d(0, 12px, 0); }
+      100% { opacity: 1; transform: scale(1) translate3d(0, 0, 0); }
     }
     .gal-item {
       position: relative;
@@ -707,9 +698,7 @@
       background: transparent;
       will-change: transform, opacity;
     }
-    .gal-item.in img {
-      animation: galSlowZoomIn 6s cubic-bezier(0.16, 1, 0.3, 1) both;
-    }
+    .gal-item.in img { animation: galSlowZoomIn 6s cubic-bezier(0.16, 1, 0.3, 1) both; }
     .gal-overlay {
       position: absolute;
       inset: 0;
@@ -718,9 +707,7 @@
       pointer-events: none;
       transition: opacity 2.2s ease;
     }
-    .gal-item.in .gal-overlay {
-      opacity: 0.12;
-    }
+    .gal-item.in .gal-overlay { opacity: 0.12; }
 
     .gift-modal {
       display: none;
@@ -738,11 +725,7 @@
       margin-bottom: 12px;
       border-bottom: 1px dashed var(--line);
     }
-    .gift-item:last-child {
-      padding-bottom: 0;
-      margin-bottom: 0;
-      border-bottom: none;
-    }
+    .gift-item:last-child { padding-bottom: 0; margin-bottom: 0; border-bottom: none; }
 
     .rsvp-card {
       background: var(--card-bg);
@@ -762,11 +745,7 @@
       font-family: inherit;
       font-size: 13px;
     }
-    .radio-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 10px;
-    }
+    .radio-row { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
     .radio-btn {
       padding: 10px;
       border-radius: 999px;
@@ -777,10 +756,7 @@
       font-weight: 600;
       cursor: pointer;
     }
-    .radio-btn.active {
-      background: var(--accent);
-      color: var(--accent-ink);
-    }
+    .radio-btn.active { background: var(--accent); color: var(--accent-ink); }
     .wish-list { display: grid; gap: 10px; margin-top: 16px; }
     .wish-item {
       display: flex;
@@ -864,7 +840,7 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      transition: opacity 0.6s ease, visibility 0.6s ease;
+      transition: opacity 0.45s ease, visibility 0.45s ease;
     }
     .loading-screen.hide {
       opacity: 0;
@@ -872,25 +848,28 @@
       pointer-events: none;
     }
     .bird-loader {
-      width: 96px;
-      height: 96px;
+      width: 112px;
+      height: 112px;
       position: relative;
+      overflow: visible;
       animation: spinRing 3.2s linear infinite;
     }
     .bird-dot {
       position: absolute;
       top: 50%;
       left: 50%;
-      width: 20px;
-      height: 20px;
-      margin: -10px 0 0 -10px;
-      transform: rotate(var(--ang)) translateY(-34px);
+      width: 24px;
+      height: 24px;
+      margin: -12px 0 0 -12px;
+      overflow: visible;
+      transform: rotate(var(--ang)) translateY(-38px);
     }
     .bird-dot svg {
       width: 100%;
       height: 100%;
       fill: var(--accent);
       display: block;
+      overflow: visible;
     }
     @keyframes spinRing {
       0% { transform: rotate(0deg); }
@@ -901,7 +880,5 @@
 <body>
   <div class="loading-screen" id="loadingScreen" aria-hidden="true">
     <div class="bird-loader">
-      <div class="bird-dot" style="--ang:0deg;"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 5.9c-.7.3-1.5.5-2.3.6.8-.5 1.5-1.3 1.8-2.2-.8.5-1.7.8-2.6 1-.8-.8-1.9-1.3-3.1-1.3-2.3 0-4.2 1.9-4.2 4.2 0 .3 0 .6.1.9-3.5-.2-6.6-1.9-8.7-4.4-.4.6-.6 1.3-.6 2.1 0 1.5.7 2.8 1.9 3.5-.7 0-1.3-.2-1.9-.5v.1c0 2 1.4 3.7 3.4 4.1-.4.1-.7.1-1.1.1-.3 0-.5 0-.8-.1.5 1.7 2.1 2.9 3.9 2.9-1.4 1.1-3.2 1.8-5.2 1.8-.3 0-.7 0-1-.1 1.9 1.2 4.1 1.9 6.5 1.9 7.8 0 12.1-6.5 12.1-12.1v-.6c.8-.5 1.5-1.3 2.1-2.1z"/></svg></div>
-      <div class="bird-dot" style="--ang:72deg;"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 5.9c-.7.3-1.5.5-2.3.6.8-.5 1.5-1.3 1.8-2.2-.8.5-1.7.8-2.6 1-.8-.8-1.9-1.3-3.1-1.3-2.3 0-4.2 1.9-4.2 4.2 0 .3 0 .6.1.9-3.5-.2-6.6-1.9-8.7-4.4-.4.6-.6 1.3-.6 2.1 0 1.5.7 2.8 1.9 3.5-.7 0-1.3-.2-1.9-.5v.1c0 2 1.4 3.7 3.4 4.1-.4.1-.7.1-1.1.1-.3 0-.5 0-.8-.1.5 1.7 2.1 2.9 3.9 2.9-1.4 1.1-3.2 1.8-5.2 1.8-.3 0-.7 0-1-.1 1.9 1.2 4.1 1.9 6.5 1.9 7.8 0 12.1-6.5 12.1-12.1v-.6c.8-.5 1.5-1.3 2.1-2.1z"/></svg></div>
-      <div class="bird-dot" style="--ang:144deg;"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 5.9c-.7.3-1.5.5-2.3.6.8-.5 1.5-1.3 1.8-2.2-.8.5-1.7.8-2.6 1-.8-.8-1.9-1.3-3.1-1.3-2.3 0-4.2 1.9-4.2 4.2 0 .3 0 .6.1.9-3.5-.2-6.6-1.9-8.7-4.4-.4.6-.6 1.3-.6 2.1 0 1.5.7 2.8 1.9 3.5-.7 0-1.3-.2-1.9-.5v.1c0 2 1.4 3.7 3.4 4.1-.4.1-.7.1-1.1.1-.3 0-.5 0-.8-.1.5 1.7 2.1 2.9 3.9 2.9-1.4 1.1-3.2 1.8-5.2 1.8-.3 0-.7 0-1-.1 1.9 1.2 4.1 1.9 6.5 1.9 7.8 0 12.1-6.5 12.1-12.1v-.6c.8-.5 1.5-1.3 2.1-2.1z"/></svg></div>
-      <div class="bird-dot" style="--ang:216deg;"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 5.9c-.7.3-1.5.5-2.3.6.8-.5 1.5-1.3 1.8-2.2-.8.5-1.7.8-2.6 1-.8-.8-1.9-1.3-3.1-1.3-2.3 0-4.2 1.9-4.2 4.2 0 .3 0 .6.1.9-3.5-.2-6.6-1.9-8.7-4.4-.4.6-.6 1.3-.6 2.1 0 1.5.7 2.8 1.9 3.5-.7 0-1.3-.2-1.9-.5v.1c0 2 1.4 3.7 3.4 4.1-.4.1-.7.1-1.1.1-.3 0-.5 0-.8-.1.5 1.7 
+      <div class="bird-dot" style="--ang:0deg;"><svg viewBox="0 0 24 24"><path d="M22 5.9c-.7.3-1.5.5-2.3.6.8-.5 1.5-1.3 1.8-2.2-.8.5-1.7.8-2.6 1-.8-.8-1.9-1.3-3.1-1.3-2.3 0-4.2 1.9-4.2 4.2 0 .3 0 .6.1.9-3.5-.2-6.6-1.9-8.7-4.4-.4.6-.6 1.3-.6 2.1 0 1.5.7 2.8 1.9 3.5-.7 0-1.3-.2-1.9-.5v.1c0 2 1.4 3.7 3.4 4.1-.4.1-.7.1-1.1.1-.3 0-.5 0-.8-.1.5 1.7 2.1 2.9 3.9 2.9-1.4 1.1-3.2 1.8-5.2 1.8-.3 0-.7 0-1-.1 1.9 1.2 4.1 1.9 6.5 1.9 7.8 0 12.1-6.5 12.1-12.1v-.6c.8-.5 1.5-1.3 2.1-2.1z"/></svg></div>
+      <div class="bird-dot" style="--ang:72deg;"><svg viewBox="0 0 24 24"><path d="M22 5.9c-.7.3-1.5.5-2.3.6.8-.5 1.5-1.3 1.8-2.2-.8.5-1.7.8-2.6 1-.8-.8-1.9-1.3-3.1-1.3-2.3 0-4.2 1.9-4.2 4.2 0 .3 0 .6.1.9-3.5-.2-6.6-1.9-8.7-4.4-.4.6-.6 1.3-.6 2.1 0 1.5.7 2.8 1.9 3.5-.7 0-1.3-.2-1.9-.5v.1c0 2 1.4 3.7 3.4 4.1-.4.1-.7.1-1.1.1-.3 0-.5 0-.8-.1.5 1.7 2.1 2.9 3.9 2.9-1.4 1.1-3.2 1.8-5.2 1.8-.3 0-.7 0-1-.1 1.9 1.2 4.1 1.9 6.
