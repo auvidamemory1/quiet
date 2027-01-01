@@ -316,10 +316,9 @@
       inset: 0;
       background:
         var(--pattern),
-        var(--soft-box),
         url("1001349038_3.jpg") center / cover repeat-y;
-      filter: var(--floral-filter) contrast(1.08);
-      opacity: 0.68;
+      filter: var(--floral-filter) brightness(1.08) contrast(1.04);
+      opacity: 0.78;
       pointer-events: none;
       z-index: 0;
     }
@@ -332,13 +331,29 @@
       max-width: 100%;
       min-width: 0;
     }
-    .phone-frame > section:nth-of-type(odd),
-    .phone-frame > header {
-      background: rgba(255, 255, 255, 0.42);
-    }
-    .phone-frame > section:nth-of-type(even),
+    .phone-frame > section,
+    .phone-frame > header,
     .phone-frame > footer {
+      background: transparent !important;
+    }
+    .phone-frame > section:nth-of-type(odd)::before,
+    .phone-frame > header::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(255, 255, 255, 0.28);
+      pointer-events: none;
+      z-index: -1;
+    }
+    .phone-frame > section:nth-of-type(even)::before,
+    .phone-frame > footer::before {
+      content: "";
+      position: absolute;
+      inset: 0;
       background: var(--accent-soft);
+      opacity: 0.55;
+      pointer-events: none;
+      z-index: -1;
     }
 
     /* Efek geser teks & foto 5 detik (JANGAN DIUBAH) */
@@ -381,7 +396,7 @@
     .hero-circle {
       width: 196px;
       height: 196px;
-      margin: 54px auto 62px;
+      margin: 34px auto 38px;
       border-radius: 999px;
       position: relative;
       overflow: visible;
@@ -449,7 +464,7 @@
     .couple-circle {
       width: 174px;
       height: 174px;
-      margin: 44px auto 54px;
+      margin: 32px auto 36px;
       border-radius: 999px;
       position: relative;
       overflow: visible;
@@ -466,11 +481,11 @@
       display: block;
     }
 
-    /* Bingkai renda bulat (1001349172_2.png) pas di tepi foto & warna tua sesuai tema */
+    /* Bingkai renda bulat mentok ke tepi foto */
     .hero-circle::after, .couple-circle::after {
       content: "";
       position: absolute;
-      inset: -34px;
+      inset: -20px;
       background-color: var(--accent-dark);
       -webkit-mask: url("1001349172_2.png") center / contain no-repeat;
       mask: url("1001349172_2.png") center / contain no-repeat;
@@ -564,6 +579,10 @@
       gap: 10px;
       margin-top: 14px;
     }
+    @keyframes galSlowIn {
+      0% { opacity: 0; transform: translate3d(0, 26px, 0) scale(0.96); }
+      100% { opacity: 1; transform: translate3d(0, 0, 0) scale(1); }
+    }
     .gal-grid img {
       width: 100%;
       height: 190px;
@@ -574,6 +593,10 @@
       box-shadow: 0 8px 18px rgba(0, 0, 0, 0.14);
       display: block;
       background: var(--soft-box);
+      opacity: 0;
+    }
+    .gal-grid img.in {
+      animation: galSlowIn 3.2s cubic-bezier(0.16, 1, 0.3, 1) both;
     }
     .gal-grid img.gal-wide {
       grid-column: span 2;
@@ -1250,7 +1273,10 @@
         : escapeHtml(coverName);
       ["coverCoupleName", "heroCoupleName", "footerCoupleName"].forEach((id) => {
         const el = document.getElementById(id);
-        if (el) el.innerHTML = coupleHtml;
+        if (el) {
+          el.innerHTML = coupleHtml;
+          el.classList.add("m-enter", "from-bottom", "in");
+        }
       });
 
       const tglPernikahan = r[12] || "";
@@ -1435,10 +1461,10 @@
 
     loadSavedWishes();
 
-    hideLoader();
     Promise.resolve(loadFromSheet())
-      .then(() => waitImagesReady(2000))
-      .finally(() => { checkVisible(); hideLoader(); });
+      .then(() => waitImagesReady(2500))
+      .finally(() => { checkVisible(); setTimeout(hideLoader, 350); });
+    setTimeout(hideLoader, 5000);
 
     // Musik & Cover
     const audio = document.getElementById("bgMusic");
